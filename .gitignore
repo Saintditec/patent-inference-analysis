@@ -1,0 +1,5 @@
+data/*.csv
+results/cleaned_patents.csv
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
